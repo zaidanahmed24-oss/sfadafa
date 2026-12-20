@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "opponentindicator",
+  "version": "${version}",
+  "name": "Opponent Indicator",
+  "description": "Shows opponents' armor durability, held items and health above their heads.",
+  "authors": ["Opponent Indicator contributors"],
+  "license": "MIT",
+  "icon": "assets/opponentindicator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["io.github.opponentindicator.OpponentIndicatorClient"],
+    "modmenu": ["io.github.opponentindicator.config.ModMenuIntegration"]
+  },
+  "mixins": ["opponentindicator.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}

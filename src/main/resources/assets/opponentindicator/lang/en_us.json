@@ -1,0 +1,15 @@
+{
+  "opponentindicator.title": "Opponent Indicator Settings",
+  "opponentindicator.enabled": "Opponent Indicator",
+  "opponentindicator.enabled.tooltip": "Turns the whole mod on or off.",
+  "opponentindicator.armor": "Armor Indicator",
+  "opponentindicator.armor.tooltip": "Shows each opponent's armor and its remaining durability.",
+  "opponentindicator.held": "Held Items",
+  "opponentindicator.held.tooltip": "Shows the items in each opponent's main hand and offhand.",
+  "opponentindicator.health": "Health Indicator",
+  "opponentindicator.health.tooltip": "Shows each opponent's health above the armor row. Absorption is gold.",
+  "opponentindicator.scale": "Scale: %s%%",
+  "opponentindicator.height": "Height Offset: %s blocks",
+  "opponentindicator.distance": "Max Distance: %s blocks",
+  "opponentindicator.preview.empty": "Nothing to show with these settings"
+}

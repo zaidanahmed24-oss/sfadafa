@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "io.github.opponentindicator.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["WorldRendererMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
